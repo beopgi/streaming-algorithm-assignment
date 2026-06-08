@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/ml-1m/
+results/*.csv
+results/*.txt
+results/graphs/*.png
